@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large datasets
+datasets/linux/*.tar
+datasets/linux/*.tar.xz
+datasets/linux/*.bin
+
+# Outputs
+outputs/
+*.c3sk
+
+# OS
+.DS_Store
+Thumbs.db
